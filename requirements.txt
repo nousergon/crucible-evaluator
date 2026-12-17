@@ -11,7 +11,7 @@ setuptools>=84.0.0
 
 # Numerics for grading / report-card aggregation
 numpy~=2.5
-pandas~=3.0
+pandas~=3.1
 
 # Shared contracts: MetricRecord (alpha_engine_lib.metrics), statistical
 # intervals (alpha_engine_lib.quant.stats.intervals), quant stats (sharpe /
