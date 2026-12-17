@@ -67,7 +67,7 @@ jobs:
           aws-region: us-east-1
 
       - name: Login to Amazon ECR
-        uses: aws-actions/amazon-ecr-login@7290e214a610b32bc0eef81748948b6d466a8783  # v2
+        uses: aws-actions/amazon-ecr-login@4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47  # v2
 
       # deploy.sh's canary steps run `python3 -m krepis.aws invoke-canary`
       # directly on THIS runner (not inside the Lambda's Docker image) —
@@ -133,5 +133,5 @@ jobs:
   notify-main-failure:
     needs: [deploy]
     if: ${{ failure() && github.ref == 'refs/heads/main' }}
-    uses: nousergon/nousergon-lib/.github/workflows/notify-ci-failure.yml@4219e541913c802ba5c93516ac664e55ed5cd8d9
+    uses: nousergon/nousergon-lib/.github/workflows/notify-ci-failure.yml@311783931d432a9f1f42393f3d62623851b30507
     secrets: inherit
