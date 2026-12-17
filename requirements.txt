@@ -1,6 +1,6 @@
 # Config / storage
 boto3~=1.43
-pydantic~=2.13
+pydantic~=2.14
 pyyaml~=6.0
 
 # setuptools floor for PYSEC-2026-3447 (newly disclosed; CI's pip-audit gate
